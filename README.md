@@ -98,7 +98,7 @@ Conhecimentos em ISO/IEC 27001, ISO/IEC 27002, LGPD, documentação de controles
 
 ## Projetos e publicações
 
-- [**Personal Info**](https://gentoober-one.github.io/info/) — Apresentação profissional, trajetória técnica e áreas de atuação.
+- [**Personal Info**](https://gentoober.com.br/) — Apresentação profissional, trajetória técnica e áreas de atuação.
 
 - [**Gentoobox**](https://github.com/gentoober-one/gentoobox) — Configurações pessoais e experimentos com ambientes Linux e gerenciadores de janelas.
 
@@ -134,7 +134,7 @@ Valorizo aprendizado contínuo, pensamento independente, experimentação e comp
 
 ## Contato
 
-**Site pessoal:** [https://gentoober-one.github.io/info/](https://gentoober-one.github.io/info/)
+**Site pessoal:** [https://gentoober.com.br/](https://gentoober.com.br/)
 
 **Empresa:** [https://silvercoreservices.com/](https://silvercoreservices.com/)
 
