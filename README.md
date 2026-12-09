@@ -138,7 +138,7 @@ Valorizo aprendizado contínuo, pensamento independente, experimentação e comp
 
 **Empresa:** [https://silvercoreservices.com/](https://silvercoreservices.com/)
 
-**Email:** [gentoober@gmail.com](mailto:gentoober@gmail.com)
+**Email:** [contato@gentoober.com.br](mailto:contato@gentoober.com.br)
 
 **Telegram:** [https://t.me/gentoober](https://t.me/gentoober)
 
